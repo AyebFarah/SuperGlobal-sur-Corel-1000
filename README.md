@@ -4,7 +4,11 @@
 *Analyse et reproduction de Shao et al., ICCV 2023, sur la base Corel-1000*
 
 **Équipe :** Meriem Melki · Farah Ayeb · Hanine Ben Amor
+
+
 **Encadrante :** Wided Miled Souid
+
+
 **Module :** Moteur de recherche d'images par Deep Learning (analyse d'articles scientifiques), décembre 2026
 
 Notebook : [`superglobal-cbir.ipynb`](superglobal-cbir.ipynb) · Présentation : [`docs/Presentation_SuperGlobal.pdf`](docs/Presentation_SuperGlobal.pdf)
